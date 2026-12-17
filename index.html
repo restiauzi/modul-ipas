@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modul Ajar IPA – Petualangan Tata Surya</title>
+<meta name="description" content="Modul Ajar Pembelajaran IPA Kelas V SD/MI: Rotasi dan Revolusi Bumi, disusun oleh Resti Auzi Ilmiah.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false">☰</button>
+  <a class="brand" href="#top">🪐 Petualangan Tata Surya</a>
+  <button class="icon-btn" id="themeBtn" aria-label="Ganti tema">🌙</button>
+</header>
+
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Daftar isi">
+    <p class="side-title">Daftar Isi</p>
+    <ol class="toc" id="toc">
+      <li><a href="#identitas"><b>A</b> Identitas Modul</a></li>
+      <li><a href="#desain"><b>B</b> Desain Pembelajaran</a></li>
+      <li><a href="#identifikasi"><b>C</b> Identifikasi Pembelajaran</a></li>
+      <li><a href="#deep"><b>D</b> Kerangka Deep Learning</a></li>
+      <li><a href="#langkah"><b>E</b> Langkah Pembelajaran</a></li>
+      <li><a href="#materi"><b>F</b> Materi Pembelajaran</a></li>
+      <li><a href="#lkpd"><b>G</b> LKPD &amp; Media Interaktif</a></li>
+      <li><a href="#asesmen"><b>H</b> Asesmen</a></li>
+      <li><a href="#pengayaan"><b>I</b> Pengayaan &amp; Remedial</a></li>
+      <li><a href="#refleksi"><b>J</b> Refleksi</a></li>
+    </ol>
+  </nav>
+  <div class="scrim" id="scrim"></div>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <span class="chip">Modul Ajar · IPA · Fase C / Kelas V</span>
+        <h1>Petualangan Tata Surya</h1>
+        <p class="sub">Rotasi dan Revolusi Bumi</p>
+        <p class="lead">Modul ajar berbasis <em>Problem Based Learning</em> dengan media interaktif digital, percobaan senter-bola, dan Rapor Petualangan.</p>
+        <div class="hero-facts">
+          <div><strong>70</strong><span>menit (2 × 35)</span></div>
+          <div><strong>4</strong><span>misi petualangan</span></div>
+          <div><strong>5</strong><span>tujuan belajar</span></div>
+        </div>
+        <p class="author">Disusun oleh <b>Resti Auzi Ilmiah</b> (2430111196)<br>
+        PGMI · Fakultas Tarbiyah dan Ilmu Keguruan · UIN Mahmud Yunus Batusangkar · 2026 M / 1448 H</p>
+        <a class="btn" href="#identitas">Mulai Menjelajah →</a>
+      </div>
+      <img class="hero-img zoomable" src="assets/cover.jpg" alt="Sampul Modul Ajar Pembelajaran IPA Sistem Tata Surya">
+    </section>
+
+    <!-- A -->
+    <section id="identitas" class="sec">
+      <h2><span class="letter">A</span> Identitas Modul</h2>
+      <dl class="info-grid">
+        <div><dt>Nama Penyusun</dt><dd>Resti Auzi Ilmiah</dd></div>
+        <div><dt>Satuan Pendidikan</dt><dd>MI/SD</dd></div>
+        <div><dt>Mata Pelajaran</dt><dd>Ilmu Pengetahuan Alam (IPA)</dd></div>
+        <div><dt>Fase/Kelas</dt><dd>C / V</dd></div>
+        <div class="wide"><dt>Materi/Topik</dt><dd>Sistem Tata Surya, Rotasi Bumi, dan Revolusi Bumi</dd></div>
+        <div><dt>Alokasi Waktu</dt><dd>2 × 35 Menit (70 menit)</dd></div>
+        <div><dt>Tahun Penyusun</dt><dd>2026</dd></div>
+        <div class="wide"><dt>Media Utama</dt><dd>Media interaktif digital berbasis HTML "Petualangan Tata Surya" (dapat dibuka di HP, tablet, laptop, atau proyektor tanpa internet)</dd></div>
+      </dl>
+    </section>
+
+    <!-- B -->
+    <section id="desain" class="sec">
+      <h2><span class="letter">B</span> Desain Pembelajaran</h2>
+
+      <div class="card">
+        <h3>Capaian Pembelajaran</h3>
+        <p>Peserta didik mendemonstrasikan bagaimana sistem tata surya bekerja dan kaitannya dengan gerak rotasi dan revolusi bumi.</p>
+      </div>
+
+      <h3 class="sub-h">Tujuan Pembelajaran</h3>
+      <ol class="goal-list">
+        <li><span>1</span><p>Melalui misi "Jelajah Planet" pada media interaktif, peserta didik mampu menyebutkan anggota tata surya (Matahari, planet, satelit, asteroid, komet, dan meteor) serta mengurutkan delapan planet dari Matahari dengan benar.</p></li>
+        <li><span>2</span><p>Melalui permainan "Urutkan Planet", peserta didik mampu menjelaskan ciri khas minimal empat planet dan peran Matahari sebagai pusat tata surya.</p></li>
+        <li><span>3</span><p>Melalui "Lab Rotasi" dan percobaan senter-bola, peserta didik mampu mendemonstrasikan rotasi Bumi serta menjelaskan terjadinya siang dan malam, gerak semu harian Matahari, dan perbedaan waktu WIB, WITA, dan WIT.</p></li>
+        <li><span>4</span><p>Melalui "Lab Revolusi" dan "Mesin Tahun Kabisat", peserta didik mampu mendemonstrasikan revolusi Bumi serta menjelaskan hubungannya dengan pergantian musim, perbedaan lama siang-malam, dan tahun kabisat.</p></li>
+        <li><span>5</span><p>Melalui "Sortir Kartu" dan presentasi kelompok, peserta didik mampu membedakan rotasi dan revolusi serta menjelaskan dengan bahasa sendiri bagaimana sistem tata surya bekerja.</p></li>
+      </ol>
+
+      <h3 class="sub-h">Alur Tujuan Pembelajaran</h3>
+      <ol class="path">
+        <li>Peserta didik mengenal tata surya dan anggotanya melalui penjelajahan planet interaktif, kartu benda langit, dan permainan mengurutkan planet.</li>
+        <li>Peserta didik menemukan ciri khas planet dan peran gravitasi Matahari yang membuat semua anggota tata surya tetap beredar pada orbitnya.</li>
+        <li>Peserta didik menyelidiki rotasi Bumi melalui simulasi putaran Bumi dan percobaan senter-bola, lalu menyimpulkan penyebab siang-malam dan perbedaan waktu.</li>
+        <li>Peserta didik menyelidiki revolusi Bumi dan kemiringan sumbunya melalui simulasi orbit, lalu menyimpulkan penyebab musim, lama siang-malam, dan tahun kabisat.</li>
+        <li>Peserta didik mengaitkan rotasi dan revolusi sebagai dua gerakan Bumi yang terjadi bersamaan, kemudian mendemonstrasikan dan mempresentasikannya kepada teman.</li>
+      </ol>
+
+      <h3 class="sub-h">Pertanyaan Pemantik</h3>
+      <div class="spark-grid">
+        <div class="spark">Saat kamu sarapan di pagi hari, temanmu di benua lain sedang tidur nyenyak. Kok bisa begitu?</div>
+        <div class="spark">Matahari "terbit" di timur dan "terbenam" di barat. Benarkah Matahari yang bergerak?</div>
+        <div class="spark">Apa bedanya Bumi berputar di tempat dengan Bumi mengelilingi Matahari?</div>
+        <div class="spark">Mengapa di negara lain ada salju dan empat musim, sedangkan di Indonesia hanya ada musim hujan dan kemarau?</div>
+      </div>
+
+      <h3 class="sub-h">Profil Pelajar Pancasila</h3>
+      <div class="pp-grid">
+        <div class="pp"><b>Bernalar kritis</b><p>Menguji dugaan dengan simulasi dan percobaan, lalu menarik kesimpulan dari bukti.</p></div>
+        <div class="pp"><b>Gotong royong</b><p>Bekerja sama dalam kelompok dengan pembagian peran (pilot, navigator, juru catat, juru bicara).</p></div>
+        <div class="pp"><b>Kreatif</b><p>Membuat penjelasan dan peragaan gerak Bumi dengan cara sendiri.</p></div>
+        <div class="pp"><b>Mandiri</b><p>Menyelesaikan misi dan menilai kemajuan belajar lewat Rapor Petualangan.</p></div>
+      </div>
+    </section>
+
+    <!-- C -->
+    <section id="identifikasi" class="sec">
+      <h2><span class="letter">C</span> Identifikasi Pembelajaran</h2>
+      <div class="acc-group" data-accordion>
+        <details class="acc" open><summary>Model Pembelajaran</summary>
+          <div class="acc-body"><p><em>Problem Based Learning</em> (PBL) berbantuan media interaktif digital</p></div></details>
+        <details class="acc"><summary>Metode</summary>
+          <div class="acc-body"><ol><li>Simulasi interaktif digital (Lab Rotasi dan Lab Revolusi)</li><li>Permainan edukatif (urutkan planet, sortir kartu, kuis petualang)</li><li>Demonstrasi/percobaan dengan senter dan bola</li><li>Bermain peran "Matahari–Bumi"</li><li>Diskusi kelompok dan tanya jawab</li></ol></div></details>
+        <details class="acc"><summary>Strategi</summary>
+          <div class="acc-body"><ol>
+            <li><b>Pembelajaran kooperatif tipe Think–Pair–Share:</b> peserta didik menuliskan dugaan sendiri, mendiskusikannya dengan pasangan, lalu membagikannya kepada kelompok dan kelas.</li>
+            <li><b>Pembelajaran berbasis permainan (gamifikasi):</b> belajar melalui misi bertahap, poin, bintang, dan lencana agar peserta didik termotivasi.</li>
+            <li><b>Pembelajaran berdiferensiasi:</b> kecepatan simulasi, kartu bantuan, dan tantangan tambahan disesuaikan dengan kesiapan peserta didik.</li></ol></div></details>
+        <details class="acc"><summary>Sumber Belajar</summary>
+          <div class="acc-body"><ol><li>Buku IPA/IPAS kelas V SD/MI.</li><li>Media interaktif HTML "Petualangan Tata Surya".</li><li>Lingkungan sekitar (posisi Matahari, bayangan, jam, dan kalender).</li><li>Globe atau peta pembagian waktu Indonesia.</li></ol></div></details>
+        <details class="acc"><summary>Pendekatan Pembelajaran</summary>
+          <div class="acc-body"><ol><li>Pendekatan saintifik (mengamati, menanya, mencoba, menalar, mengomunikasikan)</li><li>Pendekatan pembelajaran berbasis teknologi digital (TPACK)</li></ol></div></details>
+        <details class="acc"><summary>Desain Pembelajaran</summary>
+          <div class="acc-body"><p><em>Game-Based Learning</em> dengan alur "Petualangan Misi" (Misi 1 sampai Misi 4) dan Rapor Petualangan sebagai refleksi</p></div></details>
+        <details class="acc"><summary>Media Pembelajaran</summary>
+          <div class="acc-body"><ol><li>Media interaktif HTML "Petualangan Tata Surya" (simulasi planet, rotasi, revolusi, dan game).</li><li>Alat peraga: senter, bola/globe, stiker kecil, dan lembar kartu bergambar.</li><li>Proyektor/layar kelas serta 1 HP/tablet/laptop untuk setiap kelompok.</li></ol></div></details>
+        <details class="acc"><summary>Kesiapan Perangkat</summary>
+          <div class="acc-body"><p>File HTML disalin ke perangkat sebelum pembelajaran sehingga dapat dibuka tanpa internet. Jika perangkat terbatas, guru menayangkan media melalui proyektor dan kelompok bergantian mencoba.</p></div></details>
+        <details class="acc"><summary>Target Peserta Didik</summary>
+          <div class="acc-body"><p>Peserta didik reguler. <b>Diferensiasi</b> bagi yang membutuhkan dukungan: kecepatan simulasi "Pelan", kartu gambar, kalimat pembuka ("Menurutku ... karena ..."), dan pendampingan guru. <b>Pengayaan</b> bagi yang cepat memahami: menyusun penjelasan dengan dua bukti dari simulasi dan membuat soal tantangan untuk teman.</p></div></details>
+        <details class="acc"><summary>Evaluasi</summary>
+          <div class="acc-body"><ol><li>Asesmen formatif (observasi, tantangan mini, skor permainan, dan LKPD)</li><li>Asesmen sumatif (tes tertulis dan unjuk kerja demonstrasi)</li></ol></div></details>
+      </div>
+      <div class="btn-row"><button class="btn ghost" data-expand="all">Buka semua</button><button class="btn ghost" data-expand="none">Tutup semua</button></div>
+    </section>
+
+    <!-- D -->
+    <section id="deep" class="sec">
+      <h2><span class="letter">D</span> Kerangka Deep Learning</h2>
+      <div class="three">
+        <article class="card dim"><span class="emo">🧘</span><h3>Berkesadaran</h3><small>mindful learning</small><p>Guru membuka dengan salam, doa, dan latihan "pesawat siap lepas landas" (tarik napas tiga hitungan agar siap belajar). Peserta didik mengetahui tujuan dan aturan misi sehingga sadar apa yang akan dicapai.</p></article>
+        <article class="card dim"><span class="emo">🌏</span><h3>Bermakna</h3><small>meaningful learning</small><p>Peserta didik menghubungkan materi dengan pengalaman nyata: matahari terbit dan terbenam, waktu sarapan dan tidur, pergantian hujan–kemarau, serta perbedaan jam di WIB, WITA, dan WIT.</p></article>
+        <article class="card dim"><span class="emo">🎉</span><h3>Menggembirakan</h3><small>joyful learning</small><p>Belajar lewat misi, permainan, poin, bintang, lencana, dan simulasi yang bisa disentuh langsung. Percobaan senter-bola dan bermain peran membuat suasana hidup dan penuh rasa ingin tahu.</p></article>
+      </div>
+      <h3 class="sub-h">Pengalaman belajar yang dirancang</h3>
+      <div class="three">
+        <div class="exp"><b>Memahami</b><p>Menjelajah planet, membuka kartu benda langit, dan mengamati simulasi rotasi serta revolusi.</p></div>
+        <div class="exp"><b>Mengaplikasi</b><p>Mendemonstrasikan rotasi dan revolusi dengan senter dan bola, bermain Sortir Kartu, dan menjawab kuis.</p></div>
+        <div class="exp"><b>Merefleksi</b><p>Mengisi Rapor Petualangan, mencentang kemampuan yang sudah dikuasai, dan menyampaikan hal baru yang dipelajari.</p></div>
+      </div>
+    </section>
+
+    <!-- E -->
+    <section id="langkah" class="sec">
+      <h2><span class="letter">E</span> Langkah-langkah Pembelajaran</h2>
+      <p class="muted">Langkah kegiatan pembelajaran (tepat 70 menit). Klik bagian pada bilah waktu untuk melihat tahapnya.</p>
+
+      <div class="timebar" id="timebar" role="tablist" aria-label="Tahap pembelajaran">
+        <button role="tab" class="seg s1 active" data-step="0" style="flex:8">Pendahuluan<small>8'</small></button>
+        <button role="tab" class="seg s2" data-step="1" style="flex:7">1<small>7'</small></button>
+        <button role="tab" class="seg s3" data-step="2" style="flex:5">2<small>5'</small></button>
+        <button role="tab" class="seg s4" data-step="3" style="flex:25">3 Penyelidikan<small>25'</small></button>
+        <button role="tab" class="seg s5" data-step="4" style="flex:15">4 Penyajian<small>15'</small></button>
+        <button role="tab" class="seg s6" data-step="5" style="flex:10">Penutup<small>10'</small></button>
+      </div>
+
+      <div class="steps" id="steps">
+        <article class="step show">
+          <header><span class="tag">Pendahuluan</span><h3>Pembukaan <em>(8 menit)</em></h3></header>
+          <div class="two">
+            <div><h4>Aktivitas guru</h4><ol type="a">
+              <li>Menyapa, berdoa bersama, serta mengecek kehadiran dan kesiapan peserta didik.</li>
+              <li>Mengajak latihan "pesawat siap lepas landas" (tarik napas tiga hitungan) agar siap belajar.</li>
+              <li>Mengaitkan materi dengan pengalaman: Matahari terbit di pagi hari, Bulan di malam hari, dan perbedaan jam di WIB, WITA, dan WIT.</li>
+              <li>Menyampaikan CP, tujuan, empat misi petualangan, serta aturan poin, lencana, dan penggunaan perangkat.</li></ol></div>
+            <div class="student"><h4>Aktivitas peserta didik</h4><p>Menjawab salam dan berdoa, melakukan latihan napas, menceritakan pengalaman, serta menyimak tujuan dan aturan.</p></div>
+          </div>
+        </article>
+
+        <article class="step">
+          <header><span class="tag">Inti</span><h3>1. Orientasi masalah <em>(7 menit)</em></h3></header>
+          <div class="two">
+            <div><h4>Aktivitas guru</h4><p>Menyajikan masalah melalui halaman <b>Mulai</b> pada media interaktif (proyektor):</p><ol type="a">
+              <li>"Saat kamu sarapan di pagi hari, temanmu di benua lain sedang tidur nyenyak. Kok bisa?"</li>
+              <li>"Apa yang sebenarnya bergerak, Matahari atau Bumi? Mengapa musim di negara lain berbeda dengan di Indonesia?"</li>
+              <li>Menampilkan media interaktif, senter, dan bola sebagai alat penyelidikan.</li></ol></div>
+            <div class="student"><h4>Aktivitas peserta didik</h4><p>Mengamati tayangan dan alat, mengajukan pertanyaan, menuliskan dugaan awal di LKPD (<em>think</em>), lalu membandingkannya dengan teman sebangku (<em>pair</em>).</p></div>
+          </div>
+        </article>
+
+        <article class="step">
+          <header><span class="tag">Inti</span><h3>2. Organisasi belajar <em>(5 menit)</em></h3></header>
+          <div class="two">
+            <div><h4>Aktivitas guru</h4><p>Membagi kelompok 4-5 orang, membagikan LKPD dan perangkat (satu per kelompok), serta menetapkan peran: pilot (pemegang perangkat), navigator (pembaca informasi), juru catat, dan juru bicara. Menjelaskan alur Misi 1–3 dan prosedur percobaan senter-bola.</p></div>
+            <div class="student"><h4>Aktivitas peserta didik</h4><p>Berkelompok, membagi peran, menuliskan nama kelompok pada media, dan membaca petunjuk LKPD.</p></div>
+          </div>
+        </article>
+
+        <article class="step">
+          <header><span class="tag">Inti</span><h3>3. Penyelidikan <em>(25 menit)</em></h3></header>
+          <div class="two">
+            <div><h4>Aktivitas guru</h4><p>Mendampingi kelompok menjalankan tiga pos penyelidikan secara bergiliran:</p><ol type="a">
+              <li><b>Misi 1 – Jelajah Planet (7 menit):</b> menyentuh planet untuk membaca ciri khasnya, membuka kartu benda langit, dan memainkan game "Urutkan Planet".</li>
+              <li><b>Misi 2 – Lab Rotasi (9 menit):</b> menggeser jam dan mengamati sisi siang-malam, arah putaran Bumi (barat ke timur), serta jam WIB, WITA, dan WIT. Dilanjutkan percobaan senter-bola: senter sebagai Matahari, bola bertanda stiker "Indonesia" diputar berlawanan arah jarum jam.</li>
+              <li><b>Misi 3 – Lab Revolusi (9 menit):</b> menggeser tanggal (21 Maret, 21 Juni, 23 September, 22 Desember), mengamati sumbu miring dan musim di belahan utara-selatan, mencoba Mesin Tahun Kabisat, lalu memperagakan bola mengelilingi senter.</li>
+              <li>Mengajukan pertanyaan penuntun ("Apa yang berubah saat jam digeser?", "Mengapa sumbu Bumi selalu miring ke arah yang sama?") dan mengingatkan peserta didik mencatat fakta di LKPD.</li></ol></div>
+            <div class="student"><h4>Aktivitas peserta didik</h4><p>Menjalankan misi bergiliran, mengamati simulasi, memprediksi, melakukan percobaan senter-bola, mencatat hasil pada LKPD, dan mendiskusikan hubungan rotasi dan revolusi dengan siang-malam, perbedaan waktu, dan musim.</p></div>
+          </div>
+        </article>
+
+        <article class="step">
+          <header><span class="tag">Inti</span><h3>4. Penyajian hasil <em>(15 menit)</em></h3></header>
+          <div class="two">
+            <div><h4>Aktivitas guru</h4><p>Meminta tiap kelompok menyiapkan peragaan ±1,5 menit: satu anak menjadi Matahari (senter), satu anak menjadi Bumi (bola), dan menyampaikan satu temuan tentang rotasi serta satu tentang revolusi. Memberi pertanyaan pengarah dan meluruskan salah paham (Matahari tidak mengelilingi Bumi; musim bukan karena jarak Bumi–Matahari berubah).</p></div>
+            <div class="student"><h4>Aktivitas peserta didik</h4><p>Memperagakan dan mempresentasikan hasil singkat berdasarkan bukti dari simulasi dan percobaan; kelompok lain menyimak dan memberi tanggapan ("Aku setuju karena ...").</p></div>
+          </div>
+        </article>
+
+        <article class="step">
+          <header><span class="tag">Penutup</span><h3>Analisis dan evaluasi <em>(10 menit)</em></h3></header>
+          <div class="two">
+            <div><h4>Aktivitas guru</h4><ol type="a">
+              <li>Mengajak peserta didik membandingkan dugaan awal dengan temuan, lalu menyimpulkan: Bumi berotasi (24 jam) sehingga terjadi siang-malam dan perbedaan waktu; Bumi berevolusi (365¼ hari) sehingga terjadi musim dan tahun kabisat.</li>
+              <li><b>Misi 4 Arena Game:</b> Sortir Kartu dan satu putaran Kuis Petualang (±5 menit) sebagai evaluasi singkat, disertai umpan balik.</li>
+              <li>Membimbing refleksi melalui halaman <b>Hasil</b> dan pertanyaan: "Apa hal paling seru hari ini?", "Bagian mana yang masih membingungkan?". Tindak lanjut: mengamati terbit dan terbenamnya Matahari di rumah bersama keluarga.</li>
+              <li>Memberi apresiasi, lalu menutup dengan doa dan salam.</li></ol></div>
+            <div class="student"><h4>Aktivitas peserta didik</h4><p>Menyampaikan kesimpulan, mengerjakan game dan kuis, mengecek bintang dan lencana, mencentang "Aku sudah bisa ...", menuliskan satu hal yang dipahami serta satu pertanyaan, lalu berdoa dan menjawab salam.</p></div>
+          </div>
+        </article>
+      </div>
+      <div class="btn-row"><button class="btn ghost" id="prevStep">← Sebelumnya</button><button class="btn" id="nextStep">Berikutnya →</button></div>
+    </section>
+
+    <!-- F -->
+    <section id="materi" class="sec">
+      <h2><span class="letter">F</span> Materi Pembelajaran</h2>
+
+      <h3 class="topic">1. Pengertian Tata Surya</h3>
+      <figure><img class="zoomable" src="assets/tata-surya.jpg" alt="Matahari dan delapan planet dalam tata surya"><figcaption>Gambar 1. Matahari dan delapan planet dalam tata surya</figcaption></figure>
+      <p>Tata surya adalah keluarga besar benda langit dengan <b>Matahari</b> sebagai pusatnya. Semua anggotanya beredar mengelilingi Matahari karena tertarik oleh <b>gaya gravitasi</b> Matahari. Anggota tata surya meliputi planet, satelit, asteroid, komet, meteoroid, dan planet kerdil. Tata surya kita berada di dalam galaksi Bima Sakti.</p>
+      <p>Bayangkan Matahari seperti pusat sebuah lapangan dan planet-planet seperti anak-anak yang berlari mengelilinginya. Jalur lari setiap planet disebut <b>orbit</b>. Gravitasi Matahari seperti tali tak terlihat yang menjaga planet tetap berada di jalurnya.</p>
+      <div class="callout"><b>Manfaat Matahari bagi Bumi:</b>
+        <ol type="a"><li>Sumber cahaya dan panas bagi makhluk hidup.</li><li>Membantu tumbuhan membuat makanan (fotosintesis).</li><li>Pusat gravitasi yang menjaga keteraturan gerak planet.</li></ol></div>
+
+      <h3 class="topic">2. Anggota Tata Surya</h3>
+      <div class="member-grid">
+        <article class="member"><h4>☀️ Matahari</h4><p>Matahari adalah <b>bintang</b>, bukan planet. Matahari menghasilkan cahaya dan panas sendiri. Tanpa Matahari, Bumi akan sangat gelap dan dingin sehingga kehidupan tidak mungkin ada.</p></article>
+        <article class="member"><h4>🌍 Planet</h4><p>Planet adalah benda langit yang mengelilingi Matahari. Planet tidak menghasilkan cahaya sendiri, tetapi tampak bersinar karena memantulkan cahaya Matahari. Ada <b>delapan planet</b>.</p></article>
+        <article class="member"><h4>🌙 Satelit alami</h4><p>Satelit alami adalah benda langit yang mengelilingi planet. Contohnya <b>Bulan</b> yang mengelilingi Bumi. Bulan juga memengaruhi pasang surut air laut.</p></article>
+        <article class="member"><h4>🪨 Asteroid</h4><p>Asteroid adalah batuan kecil yang mengelilingi Matahari. Sebagian besar asteroid berkumpul di sabuk asteroid antara orbit Mars dan Jupiter.</p></article>
+        <article class="member"><h4>☄️ Komet</h4><p>Komet adalah bola es, debu, dan batu yang mengelilingi Matahari pada orbit lonjong. Ketika mendekati Matahari, esnya menguap sehingga membentuk ekor bercahaya.</p></article>
+        <article class="member"><h4>🌠 Meteoroid, meteor, meteorit</h4><ol><li><b>Meteoroid:</b> batu atau logam kecil di luar angkasa.</li><li><b>Meteor:</b> cahaya yang tampak ketika meteoroid memasuki atmosfer Bumi dan terbakar (sering disebut bintang jatuh).</li><li><b>Meteorit:</b> sisa meteoroid yang sampai ke permukaan Bumi.</li></ol></article>
+        <article class="member"><h4>🪐 Planet kerdil</h4><p>Planet kerdil berbentuk hampir bulat dan mengelilingi Matahari, tetapi lebih kecil dari planet dan belum "membersihkan" jalur orbitnya. Contohnya Pluto, Ceres, dan Eris.</p></article>
+      </div>
+
+      <h4 class="mini-h">Delapan planet</h4>
+      <p>Urutannya dapat diingat dengan kalimat: <b class="mnemonic">"Mama Vita Bawa Mangga, Jeruk, Salak, Untuk Nenek."</b></p>
+      <div class="table-wrap"><table class="data" id="planetTable">
+        <thead><tr><th>Urutan</th><th>Planet</th><th>Ciri khas</th><th>Satelit alami</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Merkurius</td><td>Terdekat dengan Matahari dan terkecil; permukaan berbatu penuh kawah.</td><td>Tidak ada</td></tr>
+          <tr><td>2</td><td>Venus</td><td>Disebut Bintang Kejora; terpanas karena atmosfernya sangat tebal.</td><td>Tidak ada</td></tr>
+          <tr><td>3</td><td>Bumi</td><td>Satu-satunya planet yang diketahui berpenghuni; punya air cair dan udara.</td><td>1 (Bulan)</td></tr>
+          <tr><td>4</td><td>Mars</td><td>Planet Merah karena tanahnya berkarat (oksida besi); punya gunung berapi raksasa.</td><td>2 (Phobos dan Deimos)</td></tr>
+          <tr><td>5</td><td>Jupiter</td><td>Terbesar; planet gas raksasa dengan badai Bintik Merah Besar.</td><td>Banyak (contoh: Ganymede)</td></tr>
+          <tr><td>6</td><td>Saturnus</td><td>Terkenal dengan cincin dari es, batu, dan debu; planet gas raksasa.</td><td>Banyak (contoh: Titan)</td></tr>
+          <tr><td>7</td><td>Uranus</td><td>Biru kehijauan; sumbunya sangat miring sehingga tampak berputar menyamping.</td><td>Banyak</td></tr>
+          <tr><td>8</td><td>Neptunus</td><td>Terjauh; biru dengan angin sangat kencang.</td><td>Banyak (terbesar: Triton)</td></tr>
+        </tbody></table></div>
+
+      <h3 class="topic">3. Rotasi Bumi</h3>
+      <figure><img class="zoomable" src="assets/rotasi.jpg" alt="Rotasi Bumi dan pembagian sisi siang dan malam"><figcaption>Gambar 2. Rotasi Bumi dan pembagian sisi siang dan malam</figcaption></figure>
+      <h4 class="mini-h">a. Pengertian dan arah rotasi</h4>
+      <p><b>Rotasi</b> adalah gerakan Bumi <b>berputar pada porosnya</b>. Poros Bumi adalah garis khayal dari Kutub Utara ke Kutub Selatan yang miring sekitar 23,5°. Bumi berputar dari barat ke timur (berlawanan arah jarum jam jika dilihat dari atas Kutub Utara). Satu kali rotasi membutuhkan waktu sekitar 24 jam atau satu hari.</p>
+      <h4 class="mini-h">b. Akibat rotasi Bumi</h4>
+      <ol class="effects">
+        <li><b>Siang dan malam.</b> Bagian Bumi yang menghadap Matahari mengalami siang, sedangkan yang membelakangi Matahari mengalami malam. Karena Bumi terus berputar, siang dan malam bergantian.</li>
+        <li><b>Gerak semu harian Matahari.</b> Matahari tampak terbit di timur dan terbenam di barat. Sebenarnya Bumi yang berputar, jadi gerak Matahari hanya tampak "semu".</li>
+        <li><b>Perbedaan waktu.</b> Wilayah di sebelah timur lebih dulu melihat Matahari sehingga jamnya lebih maju. Indonesia dibagi menjadi tiga daerah waktu, seperti tabel berikut.</li>
+      </ol>
+      <div class="table-wrap"><table class="data">
+        <thead><tr><th>Daerah waktu</th><th>Selisih dengan UTC</th><th>Contoh wilayah</th><th>Jika WIB pukul 07.00</th></tr></thead>
+        <tbody>
+          <tr><td>WIB (Waktu Indonesia Barat)</td><td>UTC+7</td><td>Sumatra, Jawa</td><td>07.00</td></tr>
+          <tr><td>WITA (Waktu Indonesia Tengah)</td><td>UTC+8</td><td>Kalimantan, Sulawesi, Bali</td><td>08.00</td></tr>
+          <tr><td>WIT (Waktu Indonesia Timur)</td><td>UTC+9</td><td>Maluku, Papua</td><td>09.00</td></tr>
+        </tbody></table></div>
+
+      <div class="clock-tool" id="clockTool">
+        <h4>🕒 Coba sendiri: konversi waktu</h4>
+        <label>Pukul WIB <input type="time" id="wibInput" value="07:00"></label>
+        <div class="clock-out">
+          <div><span>WIB</span><b id="outWib">07.00</b></div>
+          <div><span>WITA</span><b id="outWita">08.00</b></div>
+          <div><span>WIT</span><b id="outWit">09.00</b></div>
+        </div>
+      </div>
+
+      <h4 class="mini-h">c. Contoh rotasi dalam kehidupan sehari-hari</h4>
+      <ol><li>Kita bangun pagi saat terang dan tidur malam saat gelap.</li><li>Matahari terlihat terbit di timur dan terbenam di barat.</li><li>Teman di Papua lebih dulu melihat Matahari terbit daripada teman di Sumatra.</li></ol>
+
+      <h3 class="topic">4. Revolusi Bumi</h3>
+      <figure><img class="zoomable" src="assets/revolusi.jpg" alt="Posisi Bumi pada orbit selama satu tahun"><figcaption>Gambar 3. Posisi Bumi pada orbit selama satu tahun</figcaption></figure>
+      <h4 class="mini-h">a. Pengertian dan arah revolusi</h4>
+      <p>Revolusi adalah gerakan Bumi mengelilingi Matahari pada lintasan yang disebut orbit. Satu kali revolusi membutuhkan waktu sekitar 365¼ hari atau satu tahun. Sambil berevolusi, Bumi tetap berotasi. Sumbu Bumi miring sekitar 23,5° dan selalu mengarah ke arah yang sama selama Bumi mengelilingi Matahari.</p>
+      <h4 class="mini-h">b. Akibat revolusi Bumi</h4>
+      <ol class="effects">
+        <li><b>Pergantian musim.</b> Karena sumbu Bumi miring, bagian Bumi yang condong ke Matahari menerima sinar lebih banyak dan mengalami musim panas, sedangkan bagian yang menjauh mengalami musim dingin. Musim di belahan utara dan selatan selalu berlawanan. Negara empat musim mengalami musim semi, panas, gugur, dan dingin.</li>
+        <li><b>Perbedaan lama siang dan malam.</b> Saat belahan utara condong ke Matahari, siang di sana lebih panjang daripada malam. Saat menjauh, malamnya lebih panjang.</li>
+        <li><b>Gerak semu tahunan Matahari.</b> Sepanjang tahun, posisi Matahari tampak bergeser ke utara dan selatan jika diamati dari Bumi.</li>
+        <li><b>Tahun kabisat.</b> Satu tahun lebih panjang sekitar 6 jam dari 365 hari. Setelah empat tahun, 6 jam × 4 = 24 jam = 1 hari tambahan. Tahun yang memiliki 366 hari disebut tahun kabisat, dan bulan Februari menjadi 29 hari.</li>
+      </ol>
+
+      <div class="leap-tool" id="leapTool">
+        <h4>📅 Coba sendiri: tahun kabisat?</h4>
+        <div class="leap-row"><input type="number" id="yearInput" value="2028" min="1" max="9999" aria-label="Tahun"><button class="btn" id="leapBtn">Cek</button></div>
+        <p id="leapOut" class="leap-out" aria-live="polite"></p>
+      </div>
+
+      <div class="callout"><b>Mengapa Indonesia hanya punya dua musim?</b> Indonesia berada di sekitar khatulistiwa sehingga sinar Matahari yang diterima hampir sama sepanjang tahun. Musim di Indonesia hanya musim hujan dan musim kemarau, yang dipengaruhi oleh pola angin muson.</div>
+
+      <h4 class="mini-h">c. Contoh revolusi dalam kehidupan sehari-hari</h4>
+      <ol><li>Kalender menunjukkan pergantian tahun.</li><li>Pergantian musim hujan dan kemarau di Indonesia.</li><li>Adanya bulan Februari 29 hari setiap empat tahun.</li><li>Di negara empat musim, ada saat siang sangat panjang dan saat malam sangat panjang.</li></ol>
+
+      <h3 class="topic">5. Hubungan Rotasi dan Revolusi Bumi</h3>
+      <p>Bumi melakukan dua gerakan sekaligus. Bayangkan sebuah gasing yang berputar sambil berjalan mengelilingi lingkaran: berputar di tempat adalah rotasi, sedangkan berjalan mengelilingi lingkaran adalah revolusi. Dalam satu tahun, Bumi berotasi sekitar 365 kali sambil menyelesaikan satu kali revolusi.</p>
+      <div class="table-wrap"><table class="data compare">
+        <thead><tr><th>Pembeda</th><th>Rotasi</th><th>Revolusi</th></tr></thead>
+        <tbody>
+          <tr><td>Gerakan</td><td>Berputar pada porosnya</td><td>Mengelilingi Matahari</td></tr>
+          <tr><td>Waktu satu putaran</td><td>± 24 jam (1 hari)</td><td>± 365¼ hari (1 tahun)</td></tr>
+          <tr><td>Akibat utama</td><td>Siang dan malam, gerak semu harian Matahari, perbedaan waktu</td><td>Pergantian musim, perbedaan lama siang-malam, tahun kabisat</td></tr>
+          <tr><td>Kata kunci</td><td>Berputar di tempat</td><td>Berkeliling Matahari</td></tr>
+        </tbody></table></div>
+    </section>
+
+    <!-- G -->
+    <section id="lkpd" class="sec">
+      <h2><span class="letter">G</span> LKPD dan Media Interaktif</h2>
+      <h3 class="topic">1. Media Interaktif "Petualangan Tata Surya"</h3>
+      <p>Media berupa satu file HTML yang dapat dibuka dengan browser di HP, tablet, atau laptop tanpa internet. Tampilannya berwarna cerah, tombol besar, dan memiliki suara efek yang dapat dimatikan. Media terdiri atas empat misi yang dipilih melalui menu di bagian bawah layar.</p>
+      <div class="table-wrap"><table class="data">
+        <thead><tr><th>Menu</th><th>Isi media</th><th>Tujuan</th></tr></thead>
+        <tbody>
+          <tr><td>Mulai</td><td>Nama kelompok dan teka-teki pembuka</td><td>Memunculkan rasa ingin tahu</td></tr>
+          <tr><td>Planet (Misi 1)</td><td>Tata surya bergerak, info delapan planet, kartu benda langit, game urutkan planet</td><td>Tujuan 1 dan 2</td></tr>
+          <tr><td>Rotasi (Misi 2)</td><td>Simulasi siang-malam, arah rotasi, pemandangan Matahari, jam WIB-WITA-WIT, tantangan mini</td><td>Tujuan 3</td></tr>
+          <tr><td>Revolusi (Misi 3)</td><td>Simulasi orbit dan sumbu miring, musim utara-selatan, penghitung rotasi, mesin tahun kabisat</td><td>Tujuan 4</td></tr>
+          <tr><td>Main (Misi 4)</td><td>Sortir kartu rotasi/revolusi dan kuis 10 soal</td><td>Tujuan 5</td></tr>
+          <tr><td>Hasil</td><td>Bintang, lencana, dan refleksi "Aku sudah bisa ..."</td><td>Refleksi dan asesmen formatif</td></tr>
+        </tbody></table></div>
+
+      <p class="muted">Tampilan media interaktif pada layar HP:</p>
+      <div class="phones">
+        <figure><img class="zoomable" src="assets/mulai.jpg" alt="Halaman Mulai"><figcaption>Halaman Mulai</figcaption></figure>
+        <figure><img class="zoomable" src="assets/misi1.jpg" alt="Misi 1 Jelajah Planet"><figcaption>Misi 1: Jelajah Planet</figcaption></figure>
+        <figure><img class="zoomable" src="assets/misi2.jpg" alt="Misi 2 Lab Rotasi"><figcaption>Misi 2: Lab Rotasi</figcaption></figure>
+        <figure><img class="zoomable" src="assets/misi3.jpg" alt="Misi 3 Lab Revolusi"><figcaption>Misi 3: Lab Revolusi</figcaption></figure>
+        <figure><img class="zoomable" src="assets/sortir.jpg" alt="Misi 4 Sortir Kartu"><figcaption>Misi 4: Sortir Kartu</figcaption></figure>
+        <figure><img class="zoomable" src="assets/kuis.jpg" alt="Misi 4 Kuis Petualang"><figcaption>Misi 4: Kuis Petualang</figcaption></figure>
+      </div>
+
+      <h3 class="topic">2. Percobaan Senter dan Bola</h3>
+      <div class="callout"><b>Alat:</b> senter, bola atau globe, stiker kecil, dan lakban.</div>
+      <ol class="effects">
+        <li>Tempelkan stiker bertuliskan "Indonesia" pada bola.</li>
+        <li><b>Rotasi:</b> letakkan senter di satu sisi sebagai Matahari. Putar bola di tempat berlawanan arah jarum jam. Amati kapan stiker terkena cahaya (siang) dan kapan tidak (malam).</li>
+        <li><b>Revolusi:</b> satu anak memegang senter diam di tengah. Anak lain membawa bola, miringkan sumbunya sedikit, lalu berjalan mengelilingi senter sambil menjaga arah miring bola tetap sama. Amati bagian bola yang paling terang pada tiap posisi.</li>
+      </ol>
+
+      <h3 class="topic">3. Lembar Kerja Peserta Didik</h3>
+      <figure class="lkpd"><img class="zoomable" src="assets/lkpd.jpg" alt="LKPD Ayo Jelajahi Tata Surya"><figcaption>LKPD "Ayo Jelajahi Tata Surya!" (klik gambar untuk memperbesar)</figcaption></figure>
+    </section>
+
+    <!-- H -->
+    <section id="asesmen" class="sec">
+      <h2><span class="letter">H</span> Asesmen (Penilaian)</h2>
+      <div class="tabs" id="tabs" role="tablist">
+        <button role="tab" class="active" data-tab="0">Pengetahuan</button>
+        <button role="tab" data-tab="1">Keterampilan</button>
+        <button role="tab" data-tab="2">Sikap</button>
+        <button role="tab" data-tab="3">Soal Sumatif</button>
+      </div>
+
+      <div class="tabpanel show">
+        <h3>1. Penilaian Pengetahuan</h3>
+        <div class="table-wrap"><table class="data rubric" data-rubric>
+          <thead><tr><th>No.</th><th>Indikator penilaian</th><th>Sangat Baik (4)</th><th>Baik (3)</th><th>Cukup (2)</th><th>Perlu Bimbingan (1)</th></tr></thead>
+          <tbody>
+            <tr><td>1.</td><td>Menjelaskan pengertian tata surya dan peran Matahari</td></tr>
+            <tr><td>2.</td><td>Menyebutkan anggota tata surya dan urutan planet</td></tr>
+            <tr><td>3.</td><td>Menjelaskan pengertian dan akibat rotasi Bumi</td></tr>
+            <tr><td>4.</td><td>Menjelaskan pengertian dan akibat revolusi Bumi</td></tr>
+            <tr><td>5.</td><td>Membedakan rotasi dan revolusi Bumi</td></tr>
+          </tbody></table></div>
+      </div>
+
+      <div class="tabpanel">
+        <h3>2. Penilaian Keterampilan</h3>
+        <div class="table-wrap"><table class="data rubric" data-rubric>
+          <thead><tr><th>No.</th><th>Aspek yang dinilai</th><th>Sangat Baik (4)</th><th>Baik (3)</th><th>Cukup (2)</th><th>Perlu Bimbingan (1)</th></tr></thead>
+          <tbody>
+            <tr><td>1.</td><td>Penggunaan media interaktif secara tepat</td></tr>
+            <tr><td>2.</td><td>Ketepatan demonstrasi rotasi dan revolusi (senter dan bola)</td></tr>
+            <tr><td>3.</td><td>Ketepatan penjelasan hubungan gerak Bumi dengan akibatnya</td></tr>
+            <tr><td>4.</td><td>Penyampaian hasil di depan kelas</td></tr>
+          </tbody></table></div>
+      </div>
+
+      <div class="tabpanel">
+        <h3>3. Penilaian Sikap</h3>
+        <div class="table-wrap"><table class="data rubric" data-rubric>
+          <thead><tr><th>No.</th><th>Aspek yang diamati</th><th>Sangat Baik (4)</th><th>Baik (3)</th><th>Cukup (2)</th><th>Perlu Bimbingan (1)</th></tr></thead>
+          <tbody>
+            <tr><td>1.</td><td>Kerja sama</td></tr>
+            <tr><td>2.</td><td>Tanggung jawab</td></tr>
+            <tr><td>3.</td><td>Keaktifan</td></tr>
+            <tr><td>4.</td><td>Disiplin</td></tr>
+            <tr><td>5.</td><td>Rasa ingin tahu</td></tr>
+          </tbody></table></div>
+      </div>
+
+      <div class="tabpanel">
+        <h3>4. Soal Evaluasi Sumatif</h3>
+        <div class="soal">
+          <figure><img class="zoomable" src="assets/soal1.jpg" alt="Soal evaluasi sumatif halaman 1"></figure>
+          <figure><img class="zoomable" src="assets/soal2.jpg" alt="Soal evaluasi sumatif halaman 2"></figure>
+        </div>
+        <button class="btn" id="keyBtn" aria-expanded="false">🔑 Tampilkan kunci jawaban</button>
+        <div class="key" id="keyBox" hidden>
+          <p><b>Kunci jawaban:</b></p>
+          <div class="key-grid">
+            <span>1. B</span><span>2. A</span><span>3. C</span><span>4. D</span><span>5. B</span>
+            <span>6. A</span><span>7. B</span><span>8. C</span><span>9. B</span><span>10. C</span>
+          </div>
+          <p>Skor pilihan ganda 8 tiap soal benar (maksimal 80), ditambah uraian maksimal 20.</p>
+        </div>
+      </div>
+
+      <div class="rubric-summary" id="rubricSummary" hidden>
+        <b>Hitung nilai (latihan):</b> <span id="rsText"></span>
+      </div>
+      <p class="muted note">Nilai = (skor yang diperoleh ÷ skor maksimal) × 100. Ketuntasan mengikuti kriteria ketercapaian tujuan pembelajaran (KKTP) yang ditetapkan sekolah. Pada tabel penilaian, klik sel untuk memberi skor; kalkulator nilai muncul otomatis.</p>
+    </section>
+
+    <!-- I -->
+    <section id="pengayaan" class="sec">
+      <h2><span class="letter">I</span> Pengayaan dan Remedial</h2>
+      <div class="two-col">
+        <div>
+          <h3>🚀 Pengayaan</h3>
+          <p>Diberikan kepada peserta didik yang telah mencapai tujuan pembelajaran dengan baik atau memperoleh nilai di atas KKTP.</p>
+          <ol class="act-list">
+            <li><b>Kartu fakta planet</b><span>Membuat kartu fakta tentang satu planet favorit lengkap dengan gambar dan tiga fakta unik, lalu membagikannya kepada teman.</span></li>
+            <li><b>Detektif tahun kabisat</b><span>Menentukan apakah tahun 2028, 2030, dan 2032 termasuk tahun kabisat, lalu menjelaskan alasannya.</span></li>
+            <li><b>Kapten waktu</b><span>Menyelesaikan teka-teki jam: jika di Jayapura pukul 10.00 WIT, pukul berapa di Jakarta dan di Makassar?</span></li>
+            <li><b>Video penjelasan 30 detik</b><span>Merekam penjelasan singkat tentang penyebab siang-malam atau musim menggunakan senter dan bola.</span></li>
+            <li><b>Penjelasan dua bukti</b><span>Menuliskan hubungan gerak Bumi dengan siang-malam atau musim dengan menyertakan dua bukti dari simulasi.</span></li>
+          </ol>
+        </div>
+        <div>
+          <h3>🛠️ Remedial</h3>
+          <p>Diberikan kepada peserta didik yang belum mencapai tujuan pembelajaran atau masih kesulitan memahami materi.</p>
+          <ol class="act-list">
+            <li><b>Simulasi pelan bersama guru</b><span>Mengulang Lab Rotasi dan Lab Revolusi dengan kecepatan "Pelan" sambil didampingi guru menunjuk bagian yang berubah.</span></li>
+            <li><b>Kartu bergambar</b><span>Mencocokkan kartu gambar planet dengan namanya dan menyusun urutan planet menggunakan kalimat pengingat.</span></li>
+            <li><b>Peragaan ulang</b><span>Memperagakan rotasi dan revolusi dengan senter dan bola dibimbing guru atau teman tutor sebaya.</span></li>
+            <li><b>Sortir kartu berulang</b><span>Memainkan kembali Sortir Kartu hingga mampu membedakan rotasi dan revolusi.</span></li>
+            <li><b>Tanya jawab</b><span>Menjawab pertanyaan sederhana secara lisan, misalnya "Bumi berputar atau berkeliling jika terjadi siang dan malam?"</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- J -->
+    <section id="refleksi" class="sec">
+      <h2><span class="letter">J</span> Refleksi Guru dan Peserta Didik</h2>
+      <p class="muted">Berilah tanda centang sesuai dengan kenyataan sebenarnya. Pilihan Anda tersimpan di peramban ini.</p>
+
+      <div class="tabs" id="rtabs" role="tablist">
+        <button role="tab" class="active" data-tab="0">Refleksi Guru</button>
+        <button role="tab" data-tab="1">Refleksi Peserta Didik</button>
+      </div>
+
+      <div class="rpanel show" data-key="guru"></div>
+      <div class="rpanel" data-key="siswa"></div>
+      <div class="btn-row"><button class="btn ghost" id="resetRef">Hapus pilihan di tab ini</button></div>
+    </section>
+
+    <footer class="foot">
+      <p>Modul Ajar Pembelajaran IPA · Petualangan Tata Surya: Rotasi dan Revolusi Bumi</p>
+      <p>Disusun oleh Resti Auzi Ilmiah · 2026</p>
+    </footer>
+  </main>
+</div>
+
+<div class="lightbox" id="lightbox" hidden><button class="lb-close" aria-label="Tutup">✕</button><img alt=""></div>
+<button class="to-top" id="toTop" aria-label="Ke atas">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
